@@ -1,0 +1,11 @@
+#ifndef SIGNALS_H
+#define SIGNALS_H
+
+#include "shell.h"
+
+// Function prototypes
+void sigtstp_handler(int sig);
+void sigint_handler(int sig);
+void setup_signal_handlers(void);
+
+#endif
